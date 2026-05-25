@@ -1,0 +1,19 @@
+.DS_Store
+.build/
+.xcodebuild/
+.xcode-release/
+DerivedData/
+dist/
+xcuserdata/
+*.xcuserstate
+*.swp
+*.swo
+
+# Large generated demo media
+docs/demo/
+
+# Generated visual assets
+Resources/*.png
+Resources/*.icns
+docs/screenshots/*.png
+docs/install/*.png
